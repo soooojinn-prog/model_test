@@ -1,0 +1,354 @@
+=================================================================
+① 월매출 타겟값(Y) - THSMON_SELNG_AMT 포함 파일
+=================================================================
+  파일명 : district_sales.csv
+  행 수  : 16,951행
+  샘플값 : [9997859669, 149255384]
+
+  파일명 : golmok_sales_mapo.csv
+  행 수  : 26,666행
+  샘플값 : [318588122.0, 240145884.0]
+
+  파일명 : golmok_sales_seoul.csv
+  행 수  : 598,358행
+  샘플값 : [318588122.0, 7322854.0]
+
+=================================================================
+② BEP 계산용 임대료 - 임대료/rent/월세/보증금 포함 컬럼
+=================================================================
+  [rent_building_mapo.csv]
+    rent_building_mapo.csv -> rent -> [44.7, 44.7]
+
+=================================================================
+③ 12개월 시계열용 날짜/분기 컬럼 - year/quarter/YY/QU/date 포함
+=================================================================
+  [commercial_change_mapo.csv]
+    commercial_change_mapo.csv -> 기준_년분기_코드 -> [20254, 20254]
+
+  [commercial_trade_mapo.csv]
+    commercial_trade_mapo.csv -> 건축년도 -> [2025, 2004]
+
+  [district_avg_age.csv]
+    district_avg_age.csv -> year -> [2020, 2020]
+
+  [district_floating_pop.csv]
+    district_floating_pop.csv -> STDR_YYQU_CD -> [20191, 20192]
+
+  [district_households.csv]
+    district_households.csv -> year -> [2020, 2020]
+
+  [district_resident_pop.csv]
+    district_resident_pop.csv -> year -> [2020, 2020]
+
+  [district_sales.csv]
+    district_sales.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [district_store_timeseries.csv]
+    district_store_timeseries.csv -> quarter -> [20191, 20191]
+
+  [district_stores.csv]
+    district_stores.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [district_trend_timeseries.csv]
+    district_trend_timeseries.csv -> quarter -> [20191, 20191]
+
+  [district_worker_pop.csv]
+    district_worker_pop.csv -> STDR_YYQU_CD -> [20191, 20192]
+
+  [golmok_floating_pop_mapo.csv]
+    golmok_floating_pop_mapo.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_floating_pop_seoul.csv]
+    golmok_floating_pop_seoul.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_index_mapo.csv]
+    golmok_index_mapo.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_index_seoul.csv]
+    golmok_index_seoul.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_sales_mapo.csv]
+    golmok_sales_mapo.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_sales_seoul.csv]
+    golmok_sales_seoul.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_stores_mapo.csv]
+    golmok_stores_mapo.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_stores_seoul.csv]
+    golmok_stores_seoul.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [golmok_worker_pop_mapo.csv]
+    golmok_worker_pop_mapo.csv -> STDR_YYQU_CD -> [20241, 20241]
+
+  [golmok_worker_pop_seoul.csv]
+    golmok_worker_pop_seoul.csv -> STDR_YYQU_CD -> [20191, 20191]
+
+  [living_population_dong_mapo.csv]
+    living_population_dong_mapo.csv -> STDR_DE_ID -> [20190201, 20190201]
+
+  [living_population_mapo.csv]
+    living_population_mapo.csv -> date -> [20190101, 20190101]
+
+  [rent_building_mapo.csv]
+    rent_building_mapo.csv -> year -> [2019, 2019]
+    rent_building_mapo.csv -> quarter -> [1, 2]
+
+  [rent_small_store_mapo.csv]
+    rent_small_store_mapo.csv -> source_year -> [2019, 2019]
+    rent_small_store_mapo.csv -> 2019_1분기 -> [44.3, 54.8]
+    rent_small_store_mapo.csv -> 2019_2분기 -> [44.5, 56.6]
+    rent_small_store_mapo.csv -> 2019_3분기 -> [45.0, 57.2]
+    rent_small_store_mapo.csv -> 2019_4분기 -> [45.2, 57.2]
+    rent_small_store_mapo.csv -> 2020_1분기 -> []
+    rent_small_store_mapo.csv -> 2020_2분기 -> []
+    rent_small_store_mapo.csv -> 2020_3분기 -> []
+    rent_small_store_mapo.csv -> 2020_4분기 -> []
+    rent_small_store_mapo.csv -> 2021_1분기 -> []
+    rent_small_store_mapo.csv -> 2021_2분기 -> []
+    rent_small_store_mapo.csv -> 2021_3분기 -> []
+    rent_small_store_mapo.csv -> 2021_4분기 -> []
+
+  [sgis_business_major_count.csv]
+    sgis_business_major_count.csv -> year -> [2020, 2020]
+
+  [sgis_business_major_workers.csv]
+    sgis_business_major_workers.csv -> year -> [2020, 2020]
+
+  [sgis_business_mid_count.csv]
+    sgis_business_mid_count.csv -> year -> [2020, 2020]
+
+  [sgis_business_mid_workers.csv]
+    sgis_business_mid_workers.csv -> year -> [2020, 2020]
+
+  [sgis_household_composition.csv]
+    sgis_household_composition.csv -> year -> [2020, 2020]
+
+  [sgis_household_total.csv]
+    sgis_household_total.csv -> year -> [2020, 2020]
+
+  [sgis_population_age_gender.csv]
+    sgis_population_age_gender.csv -> year -> [2020, 2020]
+
+  [sgis_population_aging.csv]
+    sgis_population_aging.csv -> year -> [2020, 2020]
+
+  [sgis_population_avg_age.csv]
+    sgis_population_avg_age.csv -> year -> [2020, 2020]
+
+  [sgis_population_density.csv]
+    sgis_population_density.csv -> year -> [2020, 2020]
+
+  [sgis_population_total.csv]
+    sgis_population_total.csv -> year -> [2020, 2020]
+
+=================================================================
+④ 상권등급 계산용 - 유동인구/FLPOP/점포/폐업/개업 포함 컬럼
+=================================================================
+  [commercial_change_mapo.csv]
+    commercial_change_mapo.csv -> 폐업_영업_개월_평균 -> [45, 57]
+    commercial_change_mapo.csv -> 서울_폐업_영업_개월_평균 -> [53, 53]
+
+  [district_commercial_summary.csv]
+    district_commercial_summary.csv -> closure_months -> [45, 57]
+
+  [district_floating_pop.csv]
+    district_floating_pop.csv -> TOT_FLPOP_CO -> [8713860.0, 8659759.0]
+    district_floating_pop.csv -> ML_FLPOP_CO -> [4040218.0, 3955283.0]
+    district_floating_pop.csv -> FML_FLPOP_CO -> [4673638.0, 4704480.0]
+    district_floating_pop.csv -> AGRDE_10_FLPOP_CO -> [1091098.0, 1094161.0]
+    district_floating_pop.csv -> AGRDE_20_FLPOP_CO -> [1444636.0, 1455476.0]
+    district_floating_pop.csv -> AGRDE_30_FLPOP_CO -> [1722073.0, 1733147.0]
+    district_floating_pop.csv -> AGRDE_40_FLPOP_CO -> [1545758.0, 1542288.0]
+    district_floating_pop.csv -> AGRDE_50_FLPOP_CO -> [1188626.0, 1151296.0]
+    district_floating_pop.csv -> AGRDE_60_ABOVE_FLPOP_CO -> [1721670.0, 1683398.0]
+    district_floating_pop.csv -> TMZON_00_06_FLPOP_CO -> [1991166.0, 1989829.0]
+    district_floating_pop.csv -> TMZON_06_11_FLPOP_CO -> [1832389.0, 1825536.0]
+    district_floating_pop.csv -> TMZON_11_14_FLPOP_CO -> [1172771.0, 1156028.0]
+    district_floating_pop.csv -> TMZON_14_17_FLPOP_CO -> [1151883.0, 1137342.0]
+    district_floating_pop.csv -> TMZON_17_21_FLPOP_CO -> [1514353.0, 1502818.0]
+    district_floating_pop.csv -> TMZON_21_24_FLPOP_CO -> [1051300.0, 1048203.0]
+    district_floating_pop.csv -> MON_FLPOP_CO -> [1260392.0, 1255940.0]
+    district_floating_pop.csv -> TUES_FLPOP_CO -> [1267489.0, 1276208.0]
+    district_floating_pop.csv -> WED_FLPOP_CO -> [1271883.0, 1272549.0]
+    district_floating_pop.csv -> THUR_FLPOP_CO -> [1285985.0, 1266977.0]
+    district_floating_pop.csv -> FRI_FLPOP_CO -> [1275071.0, 1267378.0]
+    district_floating_pop.csv -> SAT_FLPOP_CO -> [1186468.0, 1169716.0]
+    district_floating_pop.csv -> SUN_FLPOP_CO -> [1166578.0, 1150991.0]
+
+  [district_population.csv]
+    district_population.csv -> floating_pop -> [7582400.0, 4569791.0]
+    district_population.csv -> floating_male -> [3404843.0, 2065163.0]
+    district_population.csv -> floating_female -> [4177557.0, 2504624.0]
+
+  [district_store_timeseries.csv]
+    district_store_timeseries.csv -> store_count -> [266.0, 23.0]
+    district_store_timeseries.csv -> closure_rate -> [53.33, 50.0]
+
+  [golmok_floating_pop_mapo.csv]
+    golmok_floating_pop_mapo.csv -> TOT_FLPOP_CO -> [99520.0, 2659890.0]
+    golmok_floating_pop_mapo.csv -> ML_FLPOP_CO -> [43924.0, 1280580.0]
+    golmok_floating_pop_mapo.csv -> FML_FLPOP_CO -> [55596.0, 1379310.0]
+    golmok_floating_pop_mapo.csv -> AGRDE_10_FLPOP_CO -> [11531.0, 265524.0]
+    golmok_floating_pop_mapo.csv -> AGRDE_20_FLPOP_CO -> [50272.0, 401435.0]
+    golmok_floating_pop_mapo.csv -> AGRDE_30_FLPOP_CO -> [13125.0, 528420.0]
+    golmok_floating_pop_mapo.csv -> AGRDE_40_FLPOP_CO -> [8443.0, 491880.0]
+    golmok_floating_pop_mapo.csv -> AGRDE_50_FLPOP_CO -> [7539.0, 402569.0]
+    golmok_floating_pop_mapo.csv -> AGRDE_60_ABOVE_FLPOP_CO -> [8610.0, 570062.0]
+    golmok_floating_pop_mapo.csv -> TMZON_00_06_FLPOP_CO -> [12250.0, 528058.0]
+    golmok_floating_pop_mapo.csv -> TMZON_06_11_FLPOP_CO -> [14627.0, 566825.0]
+    golmok_floating_pop_mapo.csv -> TMZON_11_14_FLPOP_CO -> [15931.0, 409514.0]
+    golmok_floating_pop_mapo.csv -> TMZON_14_17_FLPOP_CO -> [19278.0, 425038.0]
+    golmok_floating_pop_mapo.csv -> TMZON_17_21_FLPOP_CO -> [26520.0, 455019.0]
+    golmok_floating_pop_mapo.csv -> TMZON_21_24_FLPOP_CO -> [10914.0, 275439.0]
+    golmok_floating_pop_mapo.csv -> MON_FLPOP_CO -> [13310.0, 409562.0]
+    golmok_floating_pop_mapo.csv -> TUES_FLPOP_CO -> [12978.0, 409417.0]
+    golmok_floating_pop_mapo.csv -> WED_FLPOP_CO -> [13636.0, 411268.0]
+    golmok_floating_pop_mapo.csv -> THUR_FLPOP_CO -> [14131.0, 420380.0]
+    golmok_floating_pop_mapo.csv -> FRI_FLPOP_CO -> [15050.0, 401183.0]
+    golmok_floating_pop_mapo.csv -> SAT_FLPOP_CO -> [16730.0, 310161.0]
+    golmok_floating_pop_mapo.csv -> SUN_FLPOP_CO -> [13685.0, 297919.0]
+
+  [golmok_floating_pop_seoul.csv]
+    golmok_floating_pop_seoul.csv -> TOT_FLPOP_CO -> [700352.0, 5123674.0]
+    golmok_floating_pop_seoul.csv -> ML_FLPOP_CO -> [359756.0, 2802851.0]
+    golmok_floating_pop_seoul.csv -> FML_FLPOP_CO -> [340594.0, 2320823.0]
+    golmok_floating_pop_seoul.csv -> AGRDE_10_FLPOP_CO -> [44888.0, 189741.0]
+    golmok_floating_pop_seoul.csv -> AGRDE_20_FLPOP_CO -> [140916.0, 1248859.0]
+    golmok_floating_pop_seoul.csv -> AGRDE_30_FLPOP_CO -> [182543.0, 1489998.0]
+    golmok_floating_pop_seoul.csv -> AGRDE_40_FLPOP_CO -> [136481.0, 979780.0]
+    golmok_floating_pop_seoul.csv -> AGRDE_50_FLPOP_CO -> [80938.0, 573746.0]
+    golmok_floating_pop_seoul.csv -> AGRDE_60_ABOVE_FLPOP_CO -> [114586.0, 641551.0]
+    golmok_floating_pop_seoul.csv -> TMZON_00_06_FLPOP_CO -> [104869.0, 616055.0]
+    golmok_floating_pop_seoul.csv -> TMZON_06_11_FLPOP_CO -> [139300.0, 1030772.0]
+    golmok_floating_pop_seoul.csv -> TMZON_11_14_FLPOP_CO -> [125560.0, 1009349.0]
+    golmok_floating_pop_seoul.csv -> TMZON_14_17_FLPOP_CO -> [124427.0, 1029695.0]
+    golmok_floating_pop_seoul.csv -> TMZON_17_21_FLPOP_CO -> [136567.0, 1002107.0]
+    golmok_floating_pop_seoul.csv -> TMZON_21_24_FLPOP_CO -> [69630.0, 435697.0]
+    golmok_floating_pop_seoul.csv -> MON_FLPOP_CO -> [105462.0, 824944.0]
+    golmok_floating_pop_seoul.csv -> TUES_FLPOP_CO -> [106420.0, 821220.0]
+    golmok_floating_pop_seoul.csv -> WED_FLPOP_CO -> [110506.0, 856904.0]
+    golmok_floating_pop_seoul.csv -> THUR_FLPOP_CO -> [115069.0, 902709.0]
+    golmok_floating_pop_seoul.csv -> FRI_FLPOP_CO -> [111466.0, 858099.0]
+    golmok_floating_pop_seoul.csv -> SAT_FLPOP_CO -> [80262.0, 480318.0]
+    golmok_floating_pop_seoul.csv -> SUN_FLPOP_CO -> [71166.0, 379483.0]
+
+  [model_ready.csv]
+    model_ready.csv -> TOT_FLPOP_CO -> [8212633.821428572, 4149423.535714286]
+    model_ready.csv -> ML_FLPOP_CO -> [3764479.642857143, 1893984.142857143]
+    model_ready.csv -> FML_FLPOP_CO -> [4448154.5, 2255439.8928571427]
+    model_ready.csv -> AGRDE_10_FLPOP_CO -> [1009930.6071428572, 673076.6428571428]
+    model_ready.csv -> AGRDE_20_FLPOP_CO -> [1363786.25, 911214.3571428572]
+    model_ready.csv -> AGRDE_30_FLPOP_CO -> [1679881.8214285714, 674898.9642857143]
+    model_ready.csv -> AGRDE_40_FLPOP_CO -> [1501628.8214285714, 690337.3214285715]
+    model_ready.csv -> AGRDE_50_FLPOP_CO -> [1157203.9642857143, 519542.4285714286]
+    model_ready.csv -> AGRDE_60_ABOVE_FLPOP_CO -> [1500203.7142857143, 680354.2857142857]
+    model_ready.csv -> TMZON_00_06_FLPOP_CO -> [1875349.25, 982448.25]
+    model_ready.csv -> TMZON_06_11_FLPOP_CO -> [1729383.3214285714, 851725.1428571428]
+    model_ready.csv -> TMZON_11_14_FLPOP_CO -> [1102116.75, 527893.6071428572]
+    model_ready.csv -> TMZON_14_17_FLPOP_CO -> [1092572.142857143, 529058.9285714285]
+    model_ready.csv -> TMZON_17_21_FLPOP_CO -> [1425700.642857143, 728409.1071428572]
+    model_ready.csv -> TMZON_21_24_FLPOP_CO -> [987513.5, 529888.9642857143]
+    model_ready.csv -> MON_FLPOP_CO -> [1196756.0, 600822.5]
+    model_ready.csv -> TUES_FLPOP_CO -> [1204998.1785714286, 607861.8214285715]
+    model_ready.csv -> WED_FLPOP_CO -> [1203924.142857143, 605911.8571428572]
+    model_ready.csv -> THUR_FLPOP_CO -> [1203465.7142857143, 606026.0]
+    model_ready.csv -> FRI_FLPOP_CO -> [1197008.5357142857, 598981.25]
+    model_ready.csv -> SAT_FLPOP_CO -> [1112255.642857143, 572816.6785714285]
+    model_ready.csv -> SUN_FLPOP_CO -> [1094228.4642857143, 557004.0]
+    model_ready.csv -> closure_months -> [57, 53]
+
+  [store_info_mapo.csv]
+    store_info_mapo.csv -> 상가업소번호 -> ['MA010120220800218616', 'MA010120220808176530']
+
+=================================================================
+⑤ 생존확률 계산용 - 폐업률/생존/영업개월/closure_rate 포함 컬럼
+=================================================================
+  [commercial_change_mapo.csv]
+    commercial_change_mapo.csv -> 운영_영업_개월_평균 -> [85, 117]
+    commercial_change_mapo.csv -> 폐업_영업_개월_평균 -> [45, 57]
+    commercial_change_mapo.csv -> 서울_운영_영업_개월_평균 -> [115, 115]
+    commercial_change_mapo.csv -> 서울_폐업_영업_개월_평균 -> [53, 53]
+
+  [district_store_timeseries.csv]
+    district_store_timeseries.csv -> closure_rate -> [53.33, 50.0]
+
+=================================================================
+⑥ 행정동 기준 컬럼 - 행정동/dong/district/동명 포함 컬럼
+=================================================================
+  [commercial_change_mapo.csv]
+    commercial_change_mapo.csv -> 행정동_코드 -> 고유값 16개  예시: [11440740, 11440730, 11440720]
+    commercial_change_mapo.csv -> 행정동_코드_명 -> 고유값 16개  예시: ['상암동', '성산2동', '성산1동']
+
+  [district_avg_age.csv]
+    district_avg_age.csv -> 행정동코드 -> 고유값 16개  예시: [11440590, 11440600, 11440610]
+    district_avg_age.csv -> 행정동명 -> 고유값 16개  예시: ['서강동', '서교동', '합정동']
+
+  [district_commercial_summary.csv]
+    district_commercial_summary.csv -> dong_code -> 고유값 16개  예시: [11440740, 11440730, 11440720]
+    district_commercial_summary.csv -> dong_name -> 고유값 16개  예시: ['상암동', '성산2동', '성산1동']
+
+  [district_demographics.csv]
+    district_demographics.csv -> dong_code -> 고유값 16개  예시: [11440590, 11440600, 11440610]
+    district_demographics.csv -> dong_name -> 고유값 16개  예시: ['서강동', '서교동', '합정동']
+
+  [district_floating_pop.csv]
+    district_floating_pop.csv -> 행정동코드 -> 고유값 16개  예시: [11440530, 11440560, 11440540]
+    district_floating_pop.csv -> 행정동명 -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [district_households.csv]
+    district_households.csv -> 행정동코드 -> 고유값 16개  예시: [11440590, 11440600, 11440610]
+    district_households.csv -> 행정동명 -> 고유값 16개  예시: ['서강동', '서교동', '합정동']
+
+  [district_population.csv]
+    district_population.csv -> dong_code -> 고유값 16개  예시: [11440530, 11440560, 11440540]
+    district_population.csv -> dong_name -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [district_resident_pop.csv]
+    district_resident_pop.csv -> 행정동코드 -> 고유값 16개  예시: [11440590, 11440600, 11440610]
+    district_resident_pop.csv -> 행정동명 -> 고유값 16개  예시: ['서강동', '서교동', '합정동']
+
+  [district_sales.csv]
+    district_sales.csv -> 행정동코드 -> 고유값 16개  예시: [11440565, 11440600, 11440585]
+    district_sales.csv -> 행정동명 -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [district_store_timeseries.csv]
+    district_store_timeseries.csv -> dong_code -> 고유값 16개  예시: [11440530, 11440560, 11440540]
+    district_store_timeseries.csv -> dong_name -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [district_stores.csv]
+    district_stores.csv -> 행정동코드 -> 고유값 16개  예시: [11440530, 11440560, 11440540]
+    district_stores.csv -> 행정동명 -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [district_trend_timeseries.csv]
+    district_trend_timeseries.csv -> dong_code -> 고유값 16개  예시: [11440565, 11440600, 11440585]
+    district_trend_timeseries.csv -> dong_name -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [district_worker_pop.csv]
+    district_worker_pop.csv -> 행정동코드 -> 고유값 16개  예시: [11440530, 11440560, 11440540]
+    district_worker_pop.csv -> 행정동명 -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [living_population_dong_mapo.csv]
+    living_population_dong_mapo.csv -> ADSTRD_CODE_SE -> 고유값 16개  예시: [11440600, 11440610, 11440590]
+    living_population_dong_mapo.csv -> dong_name -> 고유값 16개  예시: ['서교동', '합정동', '서강동']
+
+  [living_population_mapo.csv]
+    living_population_mapo.csv -> district_code -> 고유값 1개  예시: [11440]
+
+  [model_ready.csv]
+    model_ready.csv -> 행정동명 -> 고유값 16개  예시: ['공덕동', '대흥동', '도화동']
+
+  [store_info_mapo.csv]
+    store_info_mapo.csv -> 행정동코드 -> 고유값 16개  예시: [11440730, 11440680, 11440590]
+    store_info_mapo.csv -> 행정동명 -> 고유값 16개  예시: ['성산2동', '합정동', '용강동']
+    store_info_mapo.csv -> 법정동코드 -> 고유값 26개  예시: [1144012500, 1144012200, 1144010400]
+    store_info_mapo.csv -> 법정동명 -> 고유값 26개  예시: ['성산동', '합정동', '도화동']
+
+  [trdar_dong_mapping.csv]
+    trdar_dong_mapping.csv -> 행정동코드 -> 고유값 14개  예시: [11440530, 11440600, 11440580]
+    trdar_dong_mapping.csv -> 행정동명 -> 고유값 14개  예시: ['공덕동', '서교동', '신수동']
+
+=================================================================
+분석 완료
+=================================================================
